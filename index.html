@@ -7,7 +7,7 @@
 <meta name="description" content="Sleepanda takes twelve guests at a time into the hills of China for ten nights of Chinese medicine, tea and measured sleep.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500&family=Noto+Serif+SC:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500&family=Noto+Serif+SC:wght@300;400&display=swap" rel="stylesheet">
 <style>
 :root{
   --cream:#fcfaf1; --ink:#212721; --green:#3b4a30; --sage:#d0deba; --line:rgba(33,39,33,.28);
@@ -71,9 +71,10 @@ header nav a:hover,header nav button:hover{opacity:.6}
 .hero .media video.on{opacity:1;z-index:1}
 .hero .media video.top{opacity:1;z-index:2}
 .hero .media::after{z-index:3;content:"";position:absolute;inset:0;background:rgba(24,22,18,.34)}
-.hero .title{position:absolute;inset:var(--bar) 0 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;z-index:2}
-.hero .word{font-size:clamp(46px,7.4vw,112px);font-weight:300;letter-spacing:.06em;line-height:1;text-transform:uppercase;margin-right:-.06em}
-.hero .sub{margin-top:22px;font-family:var(--sans);font-size:clamp(10px,.86vw,12.5px);letter-spacing:.3em;text-transform:uppercase;margin-right:-.3em}
+.hero .title{position:absolute;inset:var(--bar) 0 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;z-index:4}
+.hero .word{font-family:"Cormorant",var(--serif);font-size:clamp(68px,11vw,176px);font-weight:300;letter-spacing:-.012em;line-height:.9;font-feature-settings:"liga","dlig","kern";text-shadow:0 2px 40px rgba(0,0,0,.18)}
+.hero .word i{font-style:italic;margin-left:-.015em}
+.hero .sub{margin-top:clamp(20px,2.4vw,34px);font-family:var(--sans);font-size:clamp(10px,.86vw,12.5px);letter-spacing:.3em;text-transform:uppercase;margin-right:-.3em}
 
 section{position:relative}
 .pad{padding:clamp(76px,9vw,130px) 0}
@@ -265,7 +266,7 @@ footer p{margin:26px auto 0;max-width:760px}
 <section class="hero">
   <div class="media"><video class="on" autoplay muted loop playsinline poster="assets/m9-sleep.poster.jpg" src="assets/m9-sleep.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m1.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m2.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m3.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m4.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m5.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m6.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m7.mp4"></video><video muted loop playsinline preload="none" data-src="assets/m8.mp4"></video></div>
   <div class="title">
-    <div class="word">Sleepanda</div>
+    <div class="word" role="img" aria-label="Sleepanda">Slee<i>panda</i></div>
     <div class="sub">Rest, restored in China</div>
   </div>
 </section>
